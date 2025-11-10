@@ -79,3 +79,5 @@ credentials.json
 src/cache/attachments/*
 
 feedback/*
+
+full_message.txt

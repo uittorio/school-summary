@@ -10,7 +10,7 @@ class Configuration:
         self.hours_back = int(os.getenv("EMAIL_HOURS_BACK", "1"))
         self.cache_emails = os.getenv("CACHE_EMAILS", "true").lower() == "true"
         self.save_attachment_text = (
-            os.getenv("SAVE_ATTACHMENT_TEXT", "true").lower() == "true"
+            os.getenv("SAVE_ATTACHMENT_TEXT", "false").lower() == "true"
         )
 
         school_email = os.getenv("SCHOOL_EMAIL")
